@@ -1,0 +1,1 @@
+-keep class com.poz.earthquakemonitor.data.remote.dto.** { *; }
